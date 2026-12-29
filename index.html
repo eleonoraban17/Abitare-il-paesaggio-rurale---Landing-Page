@@ -26,10 +26,22 @@
         .project-text h2 { font-size: 2.5rem; margin-bottom: 20px; color: #333; }
         .project-text p { font-size: 1.1rem; color: #666; margin-bottom: 20px; }
 
-        /* Nuova Sezione Immagine Centrale */
-        .central-image-section { max-width: 1200px; margin: 0 auto; padding: 0 5% 80px 5%; text-align: center; }
-        .central-image-section img { width: 100%; max-width: 900px; /* Limita la larghezza per mantenerla ben proporzionata al centro */ height: auto; border-radius: 4px; box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1); display: inline-block; }
-
+         /* Sezione Immagine Centrale (stessa dimensione della foto a sinistra) */
+        .central-image-section { 
+            max-width: 1200px; 
+            margin: 0 auto; 
+            padding: 0 5% 80px 5%; 
+            display: flex;
+            justify-content: left;
+        }
+        .central-image-section img { 
+            width: calc(50% - 30px); /* Identica alla larghezza della colonna sinistra (50% meno metà del gap di 60px) */
+            height: auto; 
+            border-radius: 4px; 
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1); 
+            display: block; 
+        }
+        
         /* Sponsor Section */
         .sponsor-section { background: #f9f9f9; padding: 80px 5%; border-top: 1px solid #eee; text-align: center; }
         .sponsor-grid { display: flex; justify-content: space-around; align-items: center; flex-wrap: wrap; gap: 40px; margin-bottom: 60px; }
